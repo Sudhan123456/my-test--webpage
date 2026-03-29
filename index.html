@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudhan.v | Java Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>SUDHAN.V</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" data-page="home" class="nav-link active">Home</a></li>
+                <li><a href="#" data-page="about" class="nav-link">About</a></li>
+                <li><a href="#" data-page="skills" class="nav-link">Skills</a></li>
+                <li><a href="#" data-page="resume" class="nav-link">Resume</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="home-container">
+                <!-- AI Coding Animation Background -->
+                <div class="animated-background">
+                    <!-- Floating Code Brackets -->
+                    <div class="code-bracket bracket-1">&lt;</div>
+                    <div class="code-bracket bracket-2">&gt;</div>
+                    <div class="code-bracket bracket-3">{ }</div>
+                    <div class="code-bracket bracket-4">[ ]</div>
+                    <div class="code-bracket bracket-5">;</div>
+                    
+                    <!-- Binary Stream -->
+                    <div class="binary-stream">
+                        <span class="binary-digit">1</span>
+                        <span class="binary-digit">0</span>
+                        <span class="binary-digit">1</span>
+                        <span class="binary-digit">0</span>
+                        <span class="binary-digit">1</span>
+                        <span class="binary-digit">1</span>
+                        <span class="binary-digit">0</span>
+                        <span class="binary-digit">1</span>
+                    </div>
+                    
+                    <!-- Gradient Orbs -->
+                    <div class="gradient-orb orb-1"></div>
+                    <div class="gradient-orb orb-2"></div>
+                    
+                    <!-- Pulse Lines -->
+                    <div class="pulse-line line-1"></div>
+                    <div class="pulse-line line-2"></div>
+                </div>
+                
+                <!-- Home Content -->
+                <div class="home-content">
+                    <div class="profile-section">
+                        <div class="profile-image-wrapper">
+                            <div class="profile-image">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="glow-ring"></div>
+                            <div class="orbit-ring"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="home-text">
+                        <h2 class="greeting">Hello, I'm</h2>
+                        <h1 class="name">Sudhan.v</h1>
+                        <p class="title">Java Full Stack Developer</p>
+                        <p class="subtitle">Building elegant solutions with modern technologies</p>
+                        
+                        <div class="cta-buttons">
+                            <button class="btn btn-primary">Explore My Work</button>
+                            <button class="btn btn-secondary">Get In Touch</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="scroll-indicator">
+                    <div class="scroll-dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <div class="page-container">
+                <button class="back-button" onclick="navigatePage('home')">
+                    Back <i class="fas fa-arrow-right"></i>
+                </button>
+                
+                <div class="page-header">
+                    <h1 class="page-title">About Me</h1>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-intro">
+                        <p class="intro-text">
+                            I'm a passionate Java Full Stack Developer with expertise in building scalable and maintainable web applications. With a strong foundation in both frontend and backend and database technologies, I create seamless digital experiences.
+                        </p>
+                    </div>
+
+                    <div class="about-grid">
+                        <div class="about-card fade-in">
+                            <div class="card-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3>Full Stack Development</h3>
+                            <p>Specialized in Java and modern web technologies to build applications.</p>
+                        </div>
+
+                        <div class="about-card fade-in">
+                            <div class="card-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h3>Database Design</h3>
+                            <p>Expert in designing and optimizing databases with MySQL.</p>
+                        </div>
+
+                        <div class="about-card fade-in">
+                            <div class="card-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3>Responsive Design</h3>
+                            <p>Creating beautiful, responsive interfaces that work perfectly.</p>
+                        </div>
+                    </div>
+
+                    <div class="about-detailed">
+                        <h2>My Journey</h2>
+                        <p>
+                            My journey in development started with learning the basics of programming, where I built a strong foundation in Java and problem-solving. As I progressed, I developed an interest in web development and began learning HTML, CSS, and JavaScript. To apply my knowledge, I built a responsive portfolio website, which showcases my skills, projects, and understanding of modern web design. This project reflects my dedication to continuous learning and improving my development skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Page -->
+        <section id="skills" class="page">
+            <div class="page-container">
+                <button class="back-button" onclick="navigatePage('home')">
+                    Back <i class="fas fa-arrow-right"></i>
+                </button>
+                
+                <div class="page-header">
+                    <h1 class="page-title">Skills</h1>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="skills-content">
+                    <div class="skill-category">
+                        <h3 class="category-title">Backend Development</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-java"></i>
+                                </div>
+                                <h4>Java</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                                <span class="skill-level">90%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="category-title">Frontend Development</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-html5"></i>
+                                </div>
+                                <h4>HTML5</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                                <span class="skill-level">95%</span>
+                            </div>
+
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-css3-alt"></i>
+                                </div>
+                                <h4>CSS3</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 92%"></div>
+                                </div>
+                                <span class="skill-level">90%</span>
+                            </div>
+
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fab fa-js-square"></i>
+                                </div>
+                                <h4>JavaScript</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                                <span class="skill-level">75%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="category-title">Databases & Tools</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h4>MySQL</h4>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 92%"></div>
+                                </div>
+                                <span class="skill-level">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Page -->
+        <section id="projects" class="page">
+            <div class="page-container">
+                <button class="back-button" onclick="navigatePage('home')">
+                    Back <i class="fas fa-arrow-right"></i>
+                </button>
+                
+                <div class="page-header">
+                    <h1 class="page-title">Projects</h1>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="projects-content">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="" alt="Portfolio Project" class="project-img">
+                            <div class="project-overlay">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Portfolio</h3>
+                            <p>This is my personal portfolio website designed and developed to showcase my skills, projects, and experience in web development. I have built this portfolio using modern technologies like HTML, CSS, and JavaScript, focusing on responsive design and smooth user experience. It reflects my passion for coding, creativity, and continuous learning as a developer.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JAVASCRIPT</span>
+                            </div>
+                            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="" alt="Project 2" class="project-img">
+                            <div class="project-overlay">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Project Title</h3>
+                            <p>This is my personal portfolio website designed and developed to showcase my skills, projects, and experience in web development. I have built this portfolio using modern technologies like HTML, CSS, and JavaScript, focusing on responsive design and smooth user experience. It reflects my passion for coding, creativity, and continuous learning as a developer.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JAVASCRIPT</span>
+                            </div>
+                            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page">
+            <div class="page-container">
+                <button class="back-button" onclick="navigatePage('home')">
+                    Back <i class="fas fa-arrow-right"></i>
+                </button>
+                
+                <div class="page-header">
+                    <h1 class="page-title">Get In Touch</h1>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h2>Let's Work Together</h2>
+                        <p>I'm always interested in hearing about new projects and opportunities. Feel free to reach out using the form or through social media.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>sudhanccodes@gmail.com</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+91 89952 34696</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Chennai, India</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>WhatsApp</h4>
+                                    <p>+91 89952 34696</p>
+                                </div>
+                            </div>
+
+                          
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://instagram.com" target="_blank" class="social-link" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="www.linkedin.com/in/sudhan-v" target="_blank" class="social-link" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="https://github.com" target="_blank" class="social-link" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Page -->
+        <section id="resume" class="page">
+            <div class="page-container">
+                <button class="back-button" onclick="navigatePage('home')">
+                    Back <i class="fas fa-arrow-right"></i>
+                </button>
+                
+                <div class="page-header">
+                    <h1 class="page-title">Resume</h1>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="resume-content">
+                    <div class="resume-viewer">
+                        <iframe src="SUDHAN.V.pdf" class="resume-pdf" title="Resume PDF"></iframe>
+                    </div>
+                    
+                    <div class="resume-download">
+                        <a href="SUDHAN.V.pdf" download class="btn btn-primary">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Sudhan.v . All rights reserved.</p>
+            <div class="footer-social">
+                <a href="https://instagram.com" target="_blank" class="footer-social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="www.linkedin.com/in/sudhan-v" target="_blank" class="footer-social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://github.com" target="_blank" class="footer-social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
